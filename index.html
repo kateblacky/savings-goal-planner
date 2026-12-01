@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Savings Goal Planner</title>
+<style>
+body{font-family:Arial;background:#fefce8;padding:25px}
+main{max-width:450px;margin:auto;background:white;padding:25px;border-radius:12px}
+input,button{width:100%;padding:12px;margin:8px 0;box-sizing:border-box}
+button{background:#a16207;color:white;border:0;cursor:pointer}
+#result{background:#fef9c3;padding:15px;border-radius:8px}
+</style>
+</head>
+<body>
+<main>
+<h1>Savings Goal Planner</h1>
+<label>Savings Target</label>
+<input id="target" type="number" min="0" step="any" placeholder="Target amount">
+<label>Current Savings</label>
+<input id="current" type="number" min="0" step="any" placeholder="Current amount">
+<label>Monthly Savings</label>
+<input id="monthly" type="number" min="0" step="any" placeholder="Monthly contribution">
+<button id="calculate">Calculate Plan</button>
+<div id="result">Your savings plan will appear here.</div>
+</main>
+<script>
+const target=document.getElementById("target");
+const current=document.getElementById("current");
+const monthly=document.getElementById("monthly");
+const result=document.getElementById("result");
+
+document.getElementById("calculate").onclick=()=>{
+const t=Number(target.value);
+const c=Number(current.value);
+const m=Number(monthly.value);
+if(target.value===""||current.value===""||monthly.value===""||
+!Number.isFinite(t)||!Number.isFinite(c)||!Number.isFinite(m)||
+t<=0||c<0||m<=0){
+result.textContent="Enter valid savings amounts.";
+return;
+}
+const remaining=Math.max(0,t-c);
+if(remaining===0){
+result.textContent="Congratulations! Your savings goal is reached.";
+return;
+}
+const months=Math.ceil(remaining/m);
+result.textContent=
+"Remaining: "+remaining.toFixed(2)+
+" | Required Months: "+months+
+" | Estimated Completion: "+(months/12).toFixed(1)+" years";
+};
+</script>
+</main>
+</body>
+</html>
