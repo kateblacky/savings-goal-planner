@@ -10,3 +10,5 @@ A simple tool for planning savings goals.
 
 ## Purpose
 To help users organize their savings plans.
+## Usage
+Set a savings target and record your progress toward reaching the goal.
