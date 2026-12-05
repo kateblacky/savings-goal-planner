@@ -14,3 +14,5 @@ To help users organize their savings plans.
 Set a savings target and record your progress toward reaching the goal.
 ## Example
 Create a savings goal of $500 and record $100 in progress.
+## Project Goals
+Encourage structured saving and progress tracking.
