@@ -16,3 +16,6 @@ Set a savings target and record your progress toward reaching the goal.
 Create a savings goal of $500 and record $100 in progress.
 ## Project Goals
 Encourage structured saving and progress tracking.
+## Key Benefits
+- Clear savings targets
+- Easier progress monitoring
