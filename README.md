@@ -19,3 +19,5 @@ Encourage structured saving and progress tracking.
 ## Key Benefits
 - Clear savings targets
 - Easier progress monitoring
+## Future Improvements
+- Add estimated goal completion dates.
