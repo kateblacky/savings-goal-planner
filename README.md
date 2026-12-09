@@ -21,3 +21,5 @@ Encourage structured saving and progress tracking.
 - Easier progress monitoring
 ## Future Improvements
 - Add estimated goal completion dates.
+## Usage Tips
+Set realistic savings targets and review progress regularly.
