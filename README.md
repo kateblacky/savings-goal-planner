@@ -23,3 +23,5 @@ Encourage structured saving and progress tracking.
 - Add estimated goal completion dates.
 ## Usage Tips
 Set realistic savings targets and review progress regularly.
+## Testing Checklist
+- [ ] Verify savings progress calculations.
